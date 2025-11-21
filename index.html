@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Product Catalog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 style="text-align:center;">Product Catalog</h1>
+    <div class="container">
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://cdn.pixabay.com/photo/2016/11/23/06/57/isolated-t-shirt-1852115__480.png">
+            </div>
+            <div class="product-details">
+                <h2 class="product-title">Black T-Shirt</h2>
+                <p class="product-price">Rs9.99</p>
+                <p class="product-description">High-quality cotton T-shirt, comfortable and stylish.</p>
+                <div class="buttons">
+                    <button class="add-to-cart" onclick="addToCart('Black T-Shirt')">Add to Cart</button>
+                    <button class="compare" onclick="compareProduct('Black T-Shirt')">Compare</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://cdn.pixabay.com/photo/2016/12/06/09/31/blank-1886008__480.png">
+            </div>
+            <div class="product-details">
+                <h2 class="product-title">White Hoodie</h2>
+                <p class="product-price">Rs19.99</p>
+                <p class="product-description">Soft hoodie perfect for winter and casual wear.</p>
+                <div class="buttons">
+                    <button class="add-to-cart" onclick="addToCart('White Hoodie')">Add to Cart</button>
+                    <button class="compare" onclick="compareProduct('White Hoodie')">Compare</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://cdn.pixabay.com/photo/2016/11/23/06/57/isolated-t-shirt-1852114__480.png">
+            </div>
+            <div class="product-details">
+                <h2 class="product-title">Printed T-Shirt</h2>
+                <p class="product-price">Rs12.99</p>
+                <p class="product-description">Trendy printed shirt great for casual outings.</p>
+                <div class="buttons">
+                    <button class="add-to-cart" onclick="addToCart('Printed T-Shirt')">Add to Cart</button>
+                    <button class="compare" onclick="compareProduct('Printed T-Shirt')">Compare</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://cdn.pixabay.com/photo/2016/11/23/06/57/isolated-t-shirt-1852113__480.png">
+            </div>
+            <div class="product-details">
+                <h2 class="product-title">Blue T-Shirt</h2>
+                <p class="product-price">Rs10.49</p>
+                <p class="product-description">Fresh blue shade, lightweight and breathable.</p>
+                <div class="buttons">
+                    <button class="add-to-cart" onclick="addToCart('Blue T-Shirt')">Add to Cart</button>
+                    <button class="compare" onclick="compareProduct('Blue T-Shirt')">Compare</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast"></div>
+
+   
+    <script src="script.js"></script>
+</body>
+</html>
